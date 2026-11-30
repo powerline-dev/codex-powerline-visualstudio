@@ -139,9 +139,7 @@ to start in the newly active project.
 
 ## 🤝 Contributing
 
-Contributions are welcome! Open an issue, suggest a feature, or send a focused
-pull request. See the [development guide](https://github.com/powerline-dev/codex-powerline-visualstudio/blob/main/docs/development.md) for setup,
-checks, and release preparation.
+See the [contribution guidelines](https://github.com/powerline-dev/codex-powerline-visualstudio/blob/main/CONTRIBUTING.md) for how to get involved.
 
 ## Author and acknowledgments
 
